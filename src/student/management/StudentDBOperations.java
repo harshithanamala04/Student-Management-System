@@ -51,7 +51,7 @@ public class StudentDBOperations {
 		        }
 		 }
 		 
-		 // DATABASE CONNECTION METHOD (Reusable)
+		 // DATABASE CONNECTION METHOD 
 		    private static Connection getConnection() throws Exception {
 		        Class.forName(Driver);
 		        return DriverManager.getConnection(url, username, password);
@@ -84,7 +84,7 @@ public class StudentDBOperations {
 		                System.out.println("Insertion failed");
 
 		        } catch (Exception e) {
-		            System.out.println("Error inserting student");
+		            System.out.println("Error in inserting student");
 		            e.printStackTrace();
 		        }
 		    }
@@ -116,7 +116,7 @@ public class StudentDBOperations {
 		                System.out.println("Update failed (check roll number)");
 
 		        } catch (Exception e) {
-		            System.out.println("Error updating student");
+		            System.out.println("Error in updating student");
 		            e.printStackTrace();
 		        }
 		    }
@@ -139,7 +139,7 @@ public class StudentDBOperations {
 		                System.out.println("Deletion failed (check roll number)");
 
 		        } catch (Exception e) {
-		            System.out.println("Error deleting student");
+		            System.out.println("Error in deleting student");
 		            e.printStackTrace();
 		        }
 		    }
@@ -170,7 +170,7 @@ public class StudentDBOperations {
 		                System.out.println("No records found");
 
 		        } catch (Exception e) {
-		            System.out.println("Error retrieving students");
+		            System.out.println("Error in retrieving students");
 		            e.printStackTrace();
 		        }
 		    }
@@ -199,7 +199,7 @@ public class StudentDBOperations {
 		            }
 
 		        } catch (Exception e) {
-		            System.out.println("Error finding student");
+		            System.out.println("Error in finding student");
 		            e.printStackTrace();
 		        }
 		    }
